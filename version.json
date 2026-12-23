@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "5.2",
- "note": "화면을 끄거나 다른 앱을 써도 학습이 계속돼요",
- "file": "papertrade-5.2.apk",
- "sha256": "bb3444069877719f68843e8664afc7c4284bcb3798f7b280a0bfb8c9a0021e1f"
+ "code": 8,
+ "name": "5.3",
+ "note": "판단 AI를 무료 Gemini로 바꿨어요",
+ "file": "papertrade-5.3.apk",
+ "sha256": "6f2c499fa970ab0da353d0d5faa9bf5bd1af570ce74dee34b93c3e032bd76145"
 }
