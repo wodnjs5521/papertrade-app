@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "4.0",
- "note": "앱 안에서 바로 업데이트할 수 있어요",
- "file": "papertrade-4.0.apk",
- "sha256": "4f8a0501d51e1c9f5467eb56a5fd338ed2b23e21b0a2e354244e2dd668a0e659"
+ "code": 5,
+ "name": "5.0",
+ "note": "과거 시세를 매일 학습하는 기능과 무료 판단 방식을 넣었어요",
+ "file": "papertrade-5.0.apk",
+ "sha256": "198c4f1ed7979637478983779322ed80fe02481ef95cdce32917dffb45a9c364"
 }
