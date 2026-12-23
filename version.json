@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "5.1",
- "note": "매일 성적이 장부에 쌓이고 마감 때 알려드려요",
- "file": "papertrade-5.1.apk",
- "sha256": "c24c6f1b4fd2d07d1bdd3f4d398bb41a4cbfb01a32ab36d1830dd3470feafb9e"
+ "code": 7,
+ "name": "5.2",
+ "note": "화면을 끄거나 다른 앱을 써도 학습이 계속돼요",
+ "file": "papertrade-5.2.apk",
+ "sha256": "bb3444069877719f68843e8664afc7c4284bcb3798f7b280a0bfb8c9a0021e1f"
 }
