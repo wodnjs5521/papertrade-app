@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "10.0",
- "note": "첫 화면을 새로 만들었어요. 모든 종목을 작은 칸으로 한눈에 보고, 가장 눈에 띄는 종목은 크게 보여줘요.",
- "file": "papertrade-10.0.apk",
- "sha256": "a428ac921dd96f67c75328f56c9c4491fb9b90d205ff0d877ef53be5aaba3fa2"
+ "code": 15,
+ "name": "11.0",
+ "note": "많이 오른 20종목이 선으로 경주하고, AI가 공부한 만큼 거미줄이 쌓여요. 업데이트 안내를 맨 위로 옮겼어요.",
+ "file": "papertrade-11.0.apk",
+ "sha256": "461e7102a660ce257caaab9d5b6676df1b9b9b8a4ec2b3377ea3ba232ca20e13"
 }
