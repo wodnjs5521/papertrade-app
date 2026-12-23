@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "5.0",
- "note": "과거 시세를 매일 학습하는 기능과 무료 판단 방식을 넣었어요",
- "file": "papertrade-5.0.apk",
- "sha256": "198c4f1ed7979637478983779322ed80fe02481ef95cdce32917dffb45a9c364"
+ "code": 6,
+ "name": "5.1",
+ "note": "매일 성적이 장부에 쌓이고 마감 때 알려드려요",
+ "file": "papertrade-5.1.apk",
+ "sha256": "c24c6f1b4fd2d07d1bdd3f4d398bb41a4cbfb01a32ab36d1830dd3470feafb9e"
 }
