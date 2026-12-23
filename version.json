@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "5.3",
- "note": "판단 AI를 무료 Gemini로 바꿨어요",
- "file": "papertrade-5.3.apk",
- "sha256": "6f2c499fa970ab0da353d0d5faa9bf5bd1af570ce74dee34b93c3e032bd76145"
+ "code": 9,
+ "name": "6.0",
+ "note": "설정을 없앴어요. AI 키만 넣고 켜면 앱이 알아서 해요. 매도 기준과 위험 관리를 다시 만들었어요.",
+ "file": "papertrade-6.0.apk",
+ "sha256": "7d15ef5d83c3051c7098f3572698578c96b5358355ca1b44b1128a976f339c32"
 }
