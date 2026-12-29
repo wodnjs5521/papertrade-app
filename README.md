@@ -2,4 +2,4 @@
 
 가상 돈으로 연습하는 개인용 앱의 설치 파일입니다. 실제 주문 기능은 없습니다.
 
-[최신 버전 43.2 내려받기](https://github.com/wodnjs5521/papertrade-app/raw/main/papertrade-43.2.apk)
+[최신 버전 43.3 내려받기](https://github.com/wodnjs5521/papertrade-app/raw/main/papertrade-43.3.apk)
