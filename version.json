@@ -1,7 +1,7 @@
 {
- "code": 59,
- "name": "43.9",
- "note": "미국의 거래 속도를 못 읽던 까닭을 찾아 고쳤어요. 증권사가 문서와 다른 칸에 담아 보내고 있었어요.",
- "file": "papertrade-43.9.apk",
- "sha256": "a1038200e1207502adbae3217643461f4af83e06d6eebe33e947240c34bc9b82"
+ "code": 60,
+ "name": "44.0",
+ "note": "급등을 고르는 뇌에 지난 60일의 흐름을 읽는 딥러닝(GRU)을 심었어요. 한국 급등에 써요.",
+ "file": "papertrade-44.0.apk",
+ "sha256": "48cc8e671eb6a5e97ccc7eaa561f9e9c90fcfe56db235e2f2d5f007741cc8d99"
 }
