@@ -1,7 +1,7 @@
 {
- "code": 60,
- "name": "44.0",
- "note": "급등을 고르는 뇌에 지난 60일의 흐름을 읽는 딥러닝(GRU)을 심었어요. 한국 급등에 써요.",
- "file": "papertrade-44.0.apk",
- "sha256": "48cc8e671eb6a5e97ccc7eaa561f9e9c90fcfe56db235e2f2d5f007741cc8d99"
+ "code": 61,
+ "name": "45.0",
+ "note": "대시보드가 생겼어요. 홈 오른쪽 위의 '대시보드'를 누르면 내 돈, 앱이 하는 일, 돈이 몰리는 종목을 한 화면에서 볼 수 있어요.",
+ "file": "papertrade-45.0.apk",
+ "sha256": "7ab997967ec14e162ed5abd1469d548008806bcdef83e8198ccc494db1aaa4aa"
 }
